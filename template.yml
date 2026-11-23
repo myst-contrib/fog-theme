@@ -1,0 +1,34 @@
+jtex: v1
+title: Fog Theme
+description: Simple SSG site
+version: 1.0.0
+license: MIT
+source: https://github.com/myst-contrib/fog-theme.git
+thumbnail: ./thumbnail.png
+authors:
+  - name: Angus Hollands
+    website: https://github.com/agoose77
+    affiliations:
+      - 2i2c
+tags:
+  - book
+options:
+  - type: file
+    id: favicon
+    description: Local path to favicon image
+  - type: file
+    id: logo
+    description: Local path to logo image
+  - type: string
+    id: logo_text
+    description: Short text to display next to logo at the top of all pages
+  - type: string
+    id: logo_url
+    description: If specified, link logo to this URL. Otherwise, point to root page.
+parts: []
+build:
+  install: true # TODO: install and build deps?
+  start: node dist/index.mjs
+  #render: ...
+files:
+  - dist/**/*

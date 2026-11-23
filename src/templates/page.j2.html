@@ -20,9 +20,11 @@
     <header class="fog-header">
       <nav>
         <div class="fog-header-branding">
-            <div>Made with MyST</div>
             {% if config.options and config.options.logo %}
             <img class="fog-header-logo" src="{{ "/static/%s" | format(config.options.logo) | make_relative }}" />
+            {% endif %}
+            {% if config.options and config.options.logo_text %}
+            <div>{{ config.options.logo_text }}</div>
             {% endif %}
         </div>
       </nav>
